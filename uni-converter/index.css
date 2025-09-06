@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: monospace;
+    background-color:rgba(28, 28, 28, 1) ;
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    
+}
+
+.input{
+    display:flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(105, 67, 255, 1);
+    width: 500px;
+    height: 250px;
+    text-align: center;
+    padding-bottom: 40px;
+    
+}
+
+#user-input{
+    width: 100px;
+    height: 120px;
+    border:5px solid rgba(178, 149, 255, 1) ;
+    background-color: rgba(105, 67, 255, 1);
+    border-radius: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 40px;
+    font-family: monospace;
+    color: white;
+    font-weight: bold;
+}
+
+#cnvrt-btn{
+    width: 100px;
+    height: 50px;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: large;
+    color: rgba(61, 61, 61, 1);
+    border-radius: 5px;
+    border: 1px;
+}
+
+.output{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(31, 41, 55, 1);
+    height: 400px;
+}
+
+.length,
+.volume,
+.Mass{
+    background-color: rgba(39, 53, 73, 1);
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 100px;
+    border-top-left-radius: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+h2{
+    color: rgba(204, 193, 255, 1);
+}
+
+p{
+    font-size: 13px;
+    font-weight: bold;
+}
+
